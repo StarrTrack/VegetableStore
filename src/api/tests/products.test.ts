@@ -1,5 +1,5 @@
-import { describe, it, expect, vi, beforeEach } from 'vitest';
-import { fetchProducts } from '../products';
+import {beforeEach, describe, expect, it, vi} from 'vitest';
+import {fetchProducts} from '../products';
 
 const mockProducts = [
   {
@@ -34,6 +34,6 @@ describe('fetchProducts', () => {
       status: 404,
     } as Response);
 
-    await expect(fetchProducts()).rejects.toThrow('Failed to fetch products');
+    await expect(fetchProducts()).rejects.toThrow('Не удалось получить продукты');
   });
 });
