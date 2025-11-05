@@ -1,6 +1,6 @@
-import { describe, it, expect, vi } from 'vitest';
-import { CartDropdown } from '../CartDropdown';
-import { render, screen, fireEvent } from '../../__tests__/test-utils';
+import {describe, expect, it, vi} from 'vitest';
+import {CartDropdown} from '../CartDropdown';
+import {render, screen} from '../../__tests__/test-utils';
 
 const mockProduct = {
   id: 1,

@@ -1,12 +1,9 @@
 import React from 'react';
-import { Button, Group, Text, Popover } from '@mantine/core';
-import { IconChevronDown } from '@tabler/icons-react';
-import {
-  useDisclosure,
-  useClickOutside,
-  useEventListener,
-} from '@mantine/hooks';
-import { CartDropdown } from './CartDropdown';
+import {Button, Group, Popover, Text} from '@mantine/core';
+import {IconChevronDown} from '@tabler/icons-react';
+import {useClickOutside, useDisclosure, useEventListener,} from '@mantine/hooks';
+import {CartDropdown} from './CartDropdown';
+import {CartItem} from "../types.ts";
 
 interface HeaderProps {
   cart: CartItem[];
